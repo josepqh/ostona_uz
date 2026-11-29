@@ -1,0 +1,19 @@
+# Local development database. Run: docker compose up -d db
+name: ostona
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: ostona
+      POSTGRES_USER: ostona
+      POSTGRES_PASSWORD: ostona
+    ports:
+      - "127.0.0.1:54330:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ostona -d ostona"]
+      interval: 3s
+      retries: 20
+volumes:
+  pgdata:

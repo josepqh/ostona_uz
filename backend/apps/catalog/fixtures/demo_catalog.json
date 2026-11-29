@@ -1,0 +1,1161 @@
+{
+  "categories": {
+    "chairs": {
+      "uz": "Stullar",
+      "ru": "Стулья",
+      "en": "Chairs"
+    },
+    "armchairs": {
+      "uz": "Kreslolar",
+      "ru": "Кресла",
+      "en": "Armchairs"
+    },
+    "sofas": {
+      "uz": "Divanlar",
+      "ru": "Диваны",
+      "en": "Sofas"
+    },
+    "tables": {
+      "uz": "Stollar",
+      "ru": "Столы",
+      "en": "Tables"
+    },
+    "storage": {
+      "uz": "Saqlash",
+      "ru": "Хранение",
+      "en": "Storage"
+    },
+    "lighting": {
+      "uz": "Yoritish",
+      "ru": "Освещение",
+      "en": "Lighting"
+    }
+  },
+  "materials": {
+    "oak": {
+      "uz": "Eman",
+      "ru": "Дуб",
+      "en": "Oak"
+    },
+    "walnut": {
+      "uz": "Yong‘oq",
+      "ru": "Орех",
+      "en": "Walnut"
+    },
+    "beech": {
+      "uz": "Qoraqayin",
+      "ru": "Бук",
+      "en": "Beech"
+    },
+    "metal": {
+      "uz": "Metall",
+      "ru": "Металл",
+      "en": "Metal"
+    },
+    "plastic": {
+      "uz": "Polipropilen",
+      "ru": "Полипропилен",
+      "en": "Polypropylene"
+    },
+    "fabric": {
+      "uz": "Mato",
+      "ru": "Ткань",
+      "en": "Fabric"
+    },
+    "leather": {
+      "uz": "Charm",
+      "ru": "Кожа",
+      "en": "Leather"
+    },
+    "glass": {
+      "uz": "Shisha",
+      "ru": "Стекло",
+      "en": "Glass"
+    },
+    "concrete": {
+      "uz": "Beton",
+      "ru": "Бетон",
+      "en": "Concrete"
+    }
+  },
+  "colors": {
+    "white": {
+      "hex": "#f4f2ee",
+      "name": {
+        "uz": "Oq",
+        "ru": "Белый",
+        "en": "White"
+      }
+    },
+    "black": {
+      "hex": "#1f1f1c",
+      "name": {
+        "uz": "Qora",
+        "ru": "Чёрный",
+        "en": "Black"
+      }
+    },
+    "grey": {
+      "hex": "#a9a7a1",
+      "name": {
+        "uz": "Kulrang",
+        "ru": "Серый",
+        "en": "Grey"
+      }
+    },
+    "natural": {
+      "hex": "#d9bf98",
+      "name": {
+        "uz": "Tabiiy yog‘och",
+        "ru": "Натуральное дерево",
+        "en": "Natural wood"
+      }
+    },
+    "walnut": {
+      "hex": "#6b4a32",
+      "name": {
+        "uz": "Yong‘oq rang",
+        "ru": "Орех",
+        "en": "Walnut"
+      }
+    },
+    "olive": {
+      "hex": "#6b7556",
+      "name": {
+        "uz": "Zaytun",
+        "ru": "Оливковый",
+        "en": "Olive"
+      }
+    },
+    "sand": {
+      "hex": "#cfc3ad",
+      "name": {
+        "uz": "Qum rang",
+        "ru": "Песочный",
+        "en": "Sand"
+      }
+    },
+    "teal": {
+      "hex": "#3f7d84",
+      "name": {
+        "uz": "Firuza",
+        "ru": "Бирюзовый",
+        "en": "Teal"
+      }
+    },
+    "cognac": {
+      "hex": "#8a4b2a",
+      "name": {
+        "uz": "Konyak",
+        "ru": "Коньяк",
+        "en": "Cognac"
+      }
+    }
+  },
+  "products": [
+    {
+      "id": "bodom",
+      "name": {
+        "uz": "Bodom qobiq stuli",
+        "ru": "Стул Бодом",
+        "en": "Bodom Shell Chair"
+      },
+      "category": "chairs",
+      "materials": [
+        "plastic",
+        "beech"
+      ],
+      "images": [
+        "/images/chair-armless.jpg",
+        "/images/chair-white.jpg",
+        "/images/table-white.jpg"
+      ],
+      "price": 1890000,
+      "tabs": [
+        "trend",
+        "top"
+      ],
+      "dims": [
+        47,
+        53,
+        81
+      ],
+      "weight": 4.2,
+      "warrantyMonths": 18,
+      "leadDays": 14,
+      "popularity": 92,
+      "createdAt": "2026-08-02",
+      "desc": {
+        "uz": "Bir butun quyma o‘rindiq va qoraqayin oyoqlar. Yengil, chidamli va ovqatlanish stoli, ish joyi yoki oshxonaga birdek mos.",
+        "ru": "Цельное литое сиденье на ножках из бука. Лёгкий, прочный, подходит для обеденного стола, рабочего места и кухни.",
+        "en": "A one-piece moulded seat on beech legs. Light, sturdy and equally at home at the dining table, desk or kitchen."
+      },
+      "care": {
+        "uz": "Quruq yumshoq mato bilan arting. To‘g‘ridan-to‘g‘ri quyosh nuri va isitish moslamalaridan 1 m uzoqda saqlang.",
+        "ru": "Протирайте сухой мягкой тканью. Держите вдали от прямых солнечных лучей и на расстоянии 1 м от обогревателей.",
+        "en": "Wipe with a dry soft cloth. Keep out of direct sunlight and at least 1 m from heaters."
+      },
+      "variants": [
+        {
+          "id": "bodom-wh",
+          "color": "white",
+          "sku": "OST-BODOM-WH",
+          "stock": 24
+        },
+        {
+          "id": "bodom-bk",
+          "color": "black",
+          "sku": "OST-BODOM-BK",
+          "stock": 9
+        },
+        {
+          "id": "bodom-ol",
+          "color": "olive",
+          "sku": "OST-BODOM-OL",
+          "stock": 0
+        }
+      ]
+    },
+    {
+      "id": "paxta",
+      "name": {
+        "uz": "Paxta kreslo",
+        "ru": "Кресло Пахта",
+        "en": "Paxta Armchair"
+      },
+      "category": "armchairs",
+      "materials": [
+        "plastic",
+        "metal"
+      ],
+      "images": [
+        "/images/armchair-white.jpg",
+        "/images/chair-white.jpg"
+      ],
+      "price": 3690000,
+      "tabs": [
+        "trend",
+        "new"
+      ],
+      "dims": [
+        62,
+        58,
+        80
+      ],
+      "weight": 6.5,
+      "warrantyMonths": 18,
+      "leadDays": 21,
+      "popularity": 70,
+      "createdAt": "2026-10-11",
+      "desc": {
+        "uz": "Keng qo‘ltiqli qobiq va ingichka metall karkas. Ustiga zig‘ir pled tashlab, o‘qish burchagini yarating.",
+        "ru": "Широкая оболочка с подлокотниками на тонком металлическом каркасе. Добавьте льняной плед — и уголок для чтения готов.",
+        "en": "A wide armed shell on a slim metal frame. Add a linen throw and you have a reading corner."
+      },
+      "care": {
+        "uz": "Quruq yumshoq mato bilan arting. To‘g‘ridan-to‘g‘ri quyosh nuri va isitish moslamalaridan 1 m uzoqda saqlang.",
+        "ru": "Протирайте сухой мягкой тканью. Держите вдали от прямых солнечных лучей и на расстоянии 1 м от обогревателей.",
+        "en": "Wipe with a dry soft cloth. Keep out of direct sunlight and at least 1 m from heaters."
+      },
+      "variants": [
+        {
+          "id": "paxta-wh",
+          "color": "white",
+          "sku": "OST-PAXTA-WH",
+          "stock": 6
+        },
+        {
+          "id": "paxta-bk",
+          "color": "black",
+          "sku": "OST-PAXTA-BK",
+          "stock": 3
+        }
+      ]
+    },
+    {
+      "id": "zomin",
+      "name": {
+        "uz": "Zomin stuli",
+        "ru": "Стул Зомин",
+        "en": "Zomin Chair"
+      },
+      "category": "chairs",
+      "materials": [
+        "oak",
+        "fabric"
+      ],
+      "images": [
+        "/images/chair-wall.jpg",
+        "/images/dining-round.jpg",
+        "/images/chair-white2.jpg"
+      ],
+      "price": 2650000,
+      "oldPrice": 2950000,
+      "tabs": [
+        "trend",
+        "top",
+        "new"
+      ],
+      "dims": [
+        52,
+        54,
+        78
+      ],
+      "weight": 5.8,
+      "warrantyMonths": 18,
+      "leadDays": 14,
+      "popularity": 98,
+      "createdAt": "2026-09-20",
+      "desc": {
+        "uz": "Yaxlit emandan yasalgan karkas, qo‘lda tikilgan o‘rindiq va yumshoq egilgan suyanchiq. Uzoq dasturxon suhbatlari uchun.",
+        "ru": "Каркас из массива дуба, сиденье ручной работы и мягко изогнутая спинка. Для долгих разговоров за столом.",
+        "en": "A solid oak frame, hand-finished seat and softly curved back. Made for long conversations at the table."
+      },
+      "care": {
+        "uz": "Quruq yumshoq mato bilan arting. To‘g‘ridan-to‘g‘ri quyosh nuri va isitish moslamalaridan 1 m uzoqda saqlang.",
+        "ru": "Протирайте сухой мягкой тканью. Держите вдали от прямых солнечных лучей и на расстоянии 1 м от обогревателей.",
+        "en": "Wipe with a dry soft cloth. Keep out of direct sunlight and at least 1 m from heaters."
+      },
+      "variants": [
+        {
+          "id": "zomin-nt",
+          "color": "natural",
+          "sku": "OST-ZOMIN-NT",
+          "stock": 12
+        },
+        {
+          "id": "zomin-wn",
+          "color": "walnut",
+          "sku": "OST-ZOMIN-WN",
+          "stock": 4,
+          "price": 2850000
+        },
+        {
+          "id": "zomin-ol",
+          "color": "olive",
+          "sku": "OST-ZOMIN-OL",
+          "stock": 7
+        }
+      ]
+    },
+    {
+      "id": "navruz",
+      "name": {
+        "uz": "Navro‘z konsol stoli",
+        "ru": "Консоль Навруз",
+        "en": "Navruz Console"
+      },
+      "category": "storage",
+      "materials": [
+        "oak"
+      ],
+      "images": [
+        "/images/sidetable-books.jpg",
+        "/images/room-bookshelf.jpg"
+      ],
+      "price": 2200000,
+      "tabs": [
+        "trend"
+      ],
+      "dims": [
+        90,
+        35,
+        60
+      ],
+      "weight": 14,
+      "warrantyMonths": 18,
+      "leadDays": 21,
+      "popularity": 55,
+      "createdAt": "2026-07-14",
+      "desc": {
+        "uz": "Ikki ochiq tokchali past konsol. Kitoblar, savatlar yoki kirish yo‘lagi uchun.",
+        "ru": "Низкая консоль с двумя открытыми полками. Для книг, корзин или прихожей.",
+        "en": "A low console with two open shelves. For books, baskets or the hallway."
+      },
+      "care": {
+        "uz": "Quruq yumshoq mato bilan arting. To‘g‘ridan-to‘g‘ri quyosh nuri va isitish moslamalaridan 1 m uzoqda saqlang.",
+        "ru": "Протирайте сухой мягкой тканью. Держите вдали от прямых солнечных лучей и на расстоянии 1 м от обогревателей.",
+        "en": "Wipe with a dry soft cloth. Keep out of direct sunlight and at least 1 m from heaters."
+      },
+      "variants": [
+        {
+          "id": "navruz-nt",
+          "color": "natural",
+          "sku": "OST-NAVRUZ-NT",
+          "stock": 5
+        },
+        {
+          "id": "navruz-wn",
+          "color": "walnut",
+          "sku": "OST-NAVRUZ-WN",
+          "stock": 0
+        }
+      ]
+    },
+    {
+      "id": "tun",
+      "name": {
+        "uz": "Tun osma chiroq",
+        "ru": "Подвесной светильник Тун",
+        "en": "Tun Pendant Lamp"
+      },
+      "category": "lighting",
+      "materials": [
+        "metal"
+      ],
+      "images": [
+        "/images/lamp-room.jpg",
+        "/images/lamp-concrete.jpg"
+      ],
+      "price": 1120000,
+      "tabs": [
+        "trend",
+        "top"
+      ],
+      "dims": [
+        22,
+        22,
+        30
+      ],
+      "weight": 0.9,
+      "warrantyMonths": 12,
+      "leadDays": 10,
+      "popularity": 80,
+      "createdAt": "2026-06-01",
+      "desc": {
+        "uz": "Geometrik qora sim abajur. Ochiq lampa bilan yumshoq naqshli soya tashlaydi.",
+        "ru": "Геометрический абажур из чёрной проволоки. С открытой лампой отбрасывает мягкий узор теней.",
+        "en": "A geometric black wire shade that casts a soft patterned shadow around an open bulb."
+      },
+      "care": {
+        "uz": "Tozalashdan oldin tokdan uzing. E27 LED lampa, maksimal 12 Vt tavsiya etiladi.",
+        "ru": "Перед чисткой отключите от сети. Рекомендуется LED-лампа E27, не более 12 Вт.",
+        "en": "Unplug before cleaning. Use an E27 LED bulb, 12 W maximum."
+      },
+      "variants": [
+        {
+          "id": "tun-bk",
+          "color": "black",
+          "sku": "OST-TUN-BK",
+          "stock": 18
+        }
+      ]
+    },
+    {
+      "id": "nurota",
+      "name": {
+        "uz": "Nurota osma chiroq",
+        "ru": "Светильник Нурота",
+        "en": "Nurota Pendant Lamp"
+      },
+      "category": "lighting",
+      "materials": [
+        "concrete",
+        "oak"
+      ],
+      "images": [
+        "/images/lamp-white.jpg",
+        "/images/lamp-shallow.jpg"
+      ],
+      "price": 1290000,
+      "tabs": [
+        "trend",
+        "new"
+      ],
+      "dims": [
+        38,
+        38,
+        26
+      ],
+      "weight": 2.4,
+      "warrantyMonths": 12,
+      "leadDays": 10,
+      "popularity": 88,
+      "createdAt": "2026-10-02",
+      "desc": {
+        "uz": "Beton gumbaz va eman tutqich. Ovqatlanish stoli ustida iliq, pastga yo‘naltirilgan yorug‘lik beradi.",
+        "ru": "Бетонный купол и дубовый держатель. Даёт тёплый направленный вниз свет над обеденным столом.",
+        "en": "A concrete dome with an oak holder, throwing warm, downward light over the dining table."
+      },
+      "care": {
+        "uz": "Tozalashdan oldin tokdan uzing. E27 LED lampa, maksimal 12 Vt tavsiya etiladi.",
+        "ru": "Перед чисткой отключите от сети. Рекомендуется LED-лампа E27, не более 12 Вт.",
+        "en": "Unplug before cleaning. Use an E27 LED bulb, 12 W maximum."
+      },
+      "variants": [
+        {
+          "id": "nurota-gr",
+          "color": "grey",
+          "sku": "OST-NUROTA-GR",
+          "stock": 11
+        },
+        {
+          "id": "nurota-wh",
+          "color": "white",
+          "sku": "OST-NUROTA-WH",
+          "stock": 6
+        }
+      ]
+    },
+    {
+      "id": "qamish",
+      "name": {
+        "uz": "Qamish chiroqlar to‘plami",
+        "ru": "Набор светильников Камыш",
+        "en": "Qamish Pendant Set"
+      },
+      "category": "lighting",
+      "materials": [
+        "glass",
+        "concrete"
+      ],
+      "images": [
+        "/images/lamp-glass.jpg",
+        "/images/lamp-gold.jpg"
+      ],
+      "price": 1650000,
+      "tabs": [
+        "trend",
+        "top"
+      ],
+      "dims": [
+        12,
+        12,
+        120
+      ],
+      "weight": 1.6,
+      "warrantyMonths": 12,
+      "leadDays": 10,
+      "popularity": 74,
+      "createdAt": "2026-05-21",
+      "desc": {
+        "uz": "Turli balandlikda osiladigan 5 ta shisha lampa to‘plami. Oshxona oroli yoki zinapoya uchun.",
+        "ru": "Набор из 5 подвесов разной высоты. Для кухонного острова или лестничного пролёта.",
+        "en": "A set of five glass pendants hung at varied heights, for a kitchen island or stairwell."
+      },
+      "care": {
+        "uz": "Tozalashdan oldin tokdan uzing. E27 LED lampa, maksimal 12 Vt tavsiya etiladi.",
+        "ru": "Перед чисткой отключите от сети. Рекомендуется LED-лампа E27, не более 12 Вт.",
+        "en": "Unplug before cleaning. Use an E27 LED bulb, 12 W maximum."
+      },
+      "variants": [
+        {
+          "id": "qamish-mx",
+          "color": "sand",
+          "sku": "OST-QAMISH-MX",
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "id": "ipak",
+      "name": {
+        "uz": "Ipak 3 o‘rinli divan",
+        "ru": "Диван Ипак, 3-местный",
+        "en": "Ipak 3-Seat Sofa"
+      },
+      "category": "sofas",
+      "materials": [
+        "fabric",
+        "beech"
+      ],
+      "images": [
+        "/images/sofa-grey.jpg",
+        "/images/lamp-gold.jpg"
+      ],
+      "price": 14500000,
+      "oldPrice": 16200000,
+      "tabs": [
+        "trend",
+        "top",
+        "new"
+      ],
+      "dims": [
+        214,
+        92,
+        84
+      ],
+      "weight": 58,
+      "warrantyMonths": 24,
+      "leadDays": 28,
+      "popularity": 90,
+      "createdAt": "2026-09-05",
+      "desc": {
+        "uz": "Chuqur o‘rindiqli, olinadigan g‘iloflari bor uch o‘rinli divan. Mustahkam qoraqayin karkas, yuqori zichlikdagi ko‘pik.",
+        "ru": "Трёхместный диван с глубокой посадкой и съёмными чехлами. Прочный каркас из бука, пена высокой плотности.",
+        "en": "A deep-seated three-seater with removable covers, a sturdy beech frame and high-density foam."
+      },
+      "care": {
+        "uz": "Haftada bir marta changyutkich bilan tozalang. Dog‘larni darhol nam salfetka bilan olib tashlang, ishqalamang.",
+        "ru": "Пылесосьте раз в неделю. Пятна сразу промокайте влажной салфеткой, не трите.",
+        "en": "Vacuum weekly. Blot spills straight away with a damp cloth; do not rub."
+      },
+      "variants": [
+        {
+          "id": "ipak-gr",
+          "color": "grey",
+          "sku": "OST-IPAK-GR",
+          "stock": 3
+        },
+        {
+          "id": "ipak-sd",
+          "color": "sand",
+          "sku": "OST-IPAK-SD",
+          "stock": 2
+        },
+        {
+          "id": "ipak-ol",
+          "color": "olive",
+          "sku": "OST-IPAK-OL",
+          "stock": 0,
+          "price": 15200000
+        }
+      ]
+    },
+    {
+      "id": "shahrisabz",
+      "name": {
+        "uz": "Shahrisabz ish stoli",
+        "ru": "Рабочий стол Шахрисабз",
+        "en": "Shahrisabz Desk"
+      },
+      "category": "tables",
+      "materials": [
+        "oak",
+        "metal"
+      ],
+      "images": [
+        "/images/table-white.jpg",
+        "/images/chair-armless.jpg"
+      ],
+      "price": 4300000,
+      "tabs": [
+        "new",
+        "top"
+      ],
+      "dims": [
+        120,
+        60,
+        75
+      ],
+      "weight": 21,
+      "warrantyMonths": 18,
+      "leadDays": 21,
+      "popularity": 63,
+      "createdAt": "2026-10-20",
+      "desc": {
+        "uz": "A-shaklidagi oyoqli yengil ish stoli. Noutbuk, lampa va bitta o‘simlikka yetarli joy.",
+        "ru": "Лёгкий стол на А-образных ножках. Хватит места для ноутбука, лампы и одного растения.",
+        "en": "A light desk on A-frame legs, with room for a laptop, a lamp and one plant."
+      },
+      "care": {
+        "uz": "Quruq yumshoq mato bilan arting. To‘g‘ridan-to‘g‘ri quyosh nuri va isitish moslamalaridan 1 m uzoqda saqlang.",
+        "ru": "Протирайте сухой мягкой тканью. Держите вдали от прямых солнечных лучей и на расстоянии 1 м от обогревателей.",
+        "en": "Wipe with a dry soft cloth. Keep out of direct sunlight and at least 1 m from heaters."
+      },
+      "variants": [
+        {
+          "id": "shahrisabz-wh",
+          "color": "white",
+          "sku": "OST-SHAHRISABZ-WH",
+          "stock": 7
+        },
+        {
+          "id": "shahrisabz-nt",
+          "color": "natural",
+          "sku": "OST-SHAHRISABZ-NT",
+          "stock": 4
+        }
+      ]
+    },
+    {
+      "id": "tuyoq",
+      "name": {
+        "uz": "Tuyoq stuli",
+        "ru": "Стул Туёк",
+        "en": "Tuyoq Chair"
+      },
+      "category": "chairs",
+      "materials": [
+        "metal",
+        "plastic"
+      ],
+      "images": [
+        "/images/chairs-black.jpg",
+        "/images/chair-metal.jpg"
+      ],
+      "price": 1450000,
+      "tabs": [
+        "new"
+      ],
+      "dims": [
+        45,
+        50,
+        79
+      ],
+      "weight": 3.9,
+      "warrantyMonths": 18,
+      "leadDays": 14,
+      "popularity": 48,
+      "createdAt": "2026-11-01",
+      "desc": {
+        "uz": "Ingichka oyoqli, ustma-ust qo‘yiladigan stul. Kafe, oshxona va kichik ovqatlanish burchaklari uchun.",
+        "ru": "Штабелируемый стул на тонких ножках. Для кафе, кухни и небольших обеденных зон.",
+        "en": "A stackable chair on slim legs, for cafés, kitchens and small dining nooks."
+      },
+      "care": {
+        "uz": "Quruq yumshoq mato bilan arting. To‘g‘ridan-to‘g‘ri quyosh nuri va isitish moslamalaridan 1 m uzoqda saqlang.",
+        "ru": "Протирайте сухой мягкой тканью. Держите вдали от прямых солнечных лучей и на расстоянии 1 м от обогревателей.",
+        "en": "Wipe with a dry soft cloth. Keep out of direct sunlight and at least 1 m from heaters."
+      },
+      "variants": [
+        {
+          "id": "tuyoq-bk",
+          "color": "black",
+          "sku": "OST-TUYOQ-BK",
+          "stock": 30
+        },
+        {
+          "id": "tuyoq-wh",
+          "color": "white",
+          "sku": "OST-TUYOQ-WH",
+          "stock": 14
+        }
+      ]
+    },
+    {
+      "id": "oqtosh",
+      "name": {
+        "uz": "Oqtosh stuli",
+        "ru": "Стул Октош",
+        "en": "Oqtosh Chair"
+      },
+      "category": "chairs",
+      "materials": [
+        "plastic",
+        "beech"
+      ],
+      "images": [
+        "/images/chair-white.jpg",
+        "/images/chair-armless.jpg"
+      ],
+      "price": 1790000,
+      "tabs": [
+        "new",
+        "top"
+      ],
+      "dims": [
+        63,
+        59,
+        81
+      ],
+      "weight": 4.8,
+      "warrantyMonths": 18,
+      "leadDays": 14,
+      "popularity": 77,
+      "createdAt": "2026-10-28",
+      "desc": {
+        "uz": "Qo‘ltiqli qobiq va qoraqayin oyoqlar. Uzoq o‘tirish uchun keng va qulay.",
+        "ru": "Оболочка с подлокотниками на ножках из бука. Широкий и удобный для долгой посадки.",
+        "en": "An armed shell on beech legs, wide and comfortable for long sitting."
+      },
+      "care": {
+        "uz": "Quruq yumshoq mato bilan arting. To‘g‘ridan-to‘g‘ri quyosh nuri va isitish moslamalaridan 1 m uzoqda saqlang.",
+        "ru": "Протирайте сухой мягкой тканью. Держите вдали от прямых солнечных лучей и на расстоянии 1 м от обогревателей.",
+        "en": "Wipe with a dry soft cloth. Keep out of direct sunlight and at least 1 m from heaters."
+      },
+      "variants": [
+        {
+          "id": "oqtosh-wh",
+          "color": "white",
+          "sku": "OST-OQTOSH-WH",
+          "stock": 10
+        },
+        {
+          "id": "oqtosh-gr",
+          "color": "grey",
+          "sku": "OST-OQTOSH-GR",
+          "stock": 5
+        }
+      ]
+    },
+    {
+      "id": "lola",
+      "name": {
+        "uz": "Lola shisha chiroq",
+        "ru": "Стеклянный светильник Лола",
+        "en": "Lola Glass Lamp"
+      },
+      "category": "lighting",
+      "materials": [
+        "glass",
+        "metal"
+      ],
+      "images": [
+        "/images/lamp-concrete.jpg",
+        "/images/lamp-room.jpg"
+      ],
+      "price": 890000,
+      "tabs": [
+        "new"
+      ],
+      "dims": [
+        18,
+        18,
+        24
+      ],
+      "weight": 0.7,
+      "warrantyMonths": 12,
+      "leadDays": 10,
+      "popularity": 41,
+      "createdAt": "2026-11-10",
+      "desc": {
+        "uz": "Shaffof shisha qalpoq va mis rangli tutqich. Derazali burchak yoki dahliz uchun.",
+        "ru": "Прозрачный стеклянный плафон и держатель цвета меди. Для угла у окна или прихожей.",
+        "en": "A clear glass shade on a copper-tone holder, for a window corner or hallway."
+      },
+      "care": {
+        "uz": "Tozalashdan oldin tokdan uzing. E27 LED lampa, maksimal 12 Vt tavsiya etiladi.",
+        "ru": "Перед чисткой отключите от сети. Рекомендуется LED-лампа E27, не более 12 Вт.",
+        "en": "Unplug before cleaning. Use an E27 LED bulb, 12 W maximum."
+      },
+      "variants": [
+        {
+          "id": "lola-cl",
+          "color": "sand",
+          "sku": "OST-LOLA-CL",
+          "stock": 15
+        }
+      ]
+    },
+    {
+      "id": "chorvoq",
+      "name": {
+        "uz": "Chorvoq lounge kreslo",
+        "ru": "Лаунж-кресло Чорвок",
+        "en": "Chorvoq Lounge Chair"
+      },
+      "category": "armchairs",
+      "materials": [
+        "leather",
+        "walnut"
+      ],
+      "images": [
+        "/images/lamp-round.jpg",
+        "/images/lamp-gold.jpg"
+      ],
+      "price": 18900000,
+      "tabs": [
+        "top"
+      ],
+      "dims": [
+        84,
+        85,
+        84
+      ],
+      "weight": 32,
+      "warrantyMonths": 24,
+      "leadDays": 35,
+      "popularity": 85,
+      "createdAt": "2026-04-18",
+      "desc": {
+        "uz": "Yong‘oq faneridan qobiq, yumshoq anilin charm va oyoq qo‘yish pufigi. Dam olish uchun klassika.",
+        "ru": "Оболочка из орехового шпона, мягкая анилиновая кожа и пуф для ног. Классика для отдыха.",
+        "en": "Walnut veneer shells, soft aniline leather and a matching ottoman. A classic for resting."
+      },
+      "care": {
+        "uz": "Haftada bir marta changyutkich bilan tozalang. Dog‘larni darhol nam salfetka bilan olib tashlang, ishqalamang.",
+        "ru": "Пылесосьте раз в неделю. Пятна сразу промокайте влажной салфеткой, не трите.",
+        "en": "Vacuum weekly. Blot spills straight away with a damp cloth; do not rub."
+      },
+      "variants": [
+        {
+          "id": "chorvoq-cg",
+          "color": "cognac",
+          "sku": "OST-CHORVOQ-CG",
+          "stock": 2
+        },
+        {
+          "id": "chorvoq-bk",
+          "color": "black",
+          "sku": "OST-CHORVOQ-BK",
+          "stock": 1,
+          "price": 19600000
+        }
+      ]
+    },
+    {
+      "id": "chinor",
+      "name": {
+        "uz": "Chinor yumaloq stoli",
+        "ru": "Круглый стол Чинор",
+        "en": "Chinor Round Table"
+      },
+      "category": "tables",
+      "materials": [
+        "oak"
+      ],
+      "images": [
+        "/images/dining-round.jpg",
+        "/images/chair-wall.jpg"
+      ],
+      "price": 7900000,
+      "tabs": [
+        "top",
+        "new"
+      ],
+      "dims": [
+        120,
+        120,
+        75
+      ],
+      "weight": 38,
+      "warrantyMonths": 24,
+      "leadDays": 28,
+      "popularity": 81,
+      "createdAt": "2026-09-28",
+      "desc": {
+        "uz": "Ø120 sm yaxlit eman stol, 4–6 kishiga. Markaziy tayanch oyoq tizzalarga xalaqit bermaydi.",
+        "ru": "Стол из массива дуба Ø120 см на 4–6 персон. Центральная опора не мешает коленям.",
+        "en": "A Ø120 cm solid oak table for four to six. The central pedestal keeps knees free."
+      },
+      "care": {
+        "uz": "Quruq yumshoq mato bilan arting. To‘g‘ridan-to‘g‘ri quyosh nuri va isitish moslamalaridan 1 m uzoqda saqlang.",
+        "ru": "Протирайте сухой мягкой тканью. Держите вдали от прямых солнечных лучей и на расстоянии 1 м от обогревателей.",
+        "en": "Wipe with a dry soft cloth. Keep out of direct sunlight and at least 1 m from heaters."
+      },
+      "variants": [
+        {
+          "id": "chinor-nt",
+          "color": "natural",
+          "sku": "OST-CHINOR-NT",
+          "stock": 3
+        },
+        {
+          "id": "chinor-wn",
+          "color": "walnut",
+          "sku": "OST-CHINOR-WN",
+          "stock": 0,
+          "price": 8400000
+        }
+      ]
+    },
+    {
+      "id": "boysun",
+      "name": {
+        "uz": "Boysun javoni",
+        "ru": "Стеллаж Бойсун",
+        "en": "Boysun Shelving"
+      },
+      "category": "storage",
+      "materials": [
+        "walnut",
+        "metal"
+      ],
+      "images": [
+        "/images/room-bookshelf.jpg",
+        "/images/sidetable-books.jpg"
+      ],
+      "price": 6400000,
+      "tabs": [
+        "top"
+      ],
+      "dims": [
+        100,
+        36,
+        190
+      ],
+      "weight": 46,
+      "warrantyMonths": 24,
+      "leadDays": 28,
+      "popularity": 58,
+      "createdAt": "2026-03-10",
+      "desc": {
+        "uz": "Besh tokchali ochiq javon, devorga mahkamlash to‘plami bilan. Har tokcha 30 kg gacha ko‘taradi.",
+        "ru": "Открытый стеллаж с пятью полками и креплением к стене. Каждая полка выдерживает до 30 кг.",
+        "en": "Five-shelf open shelving with a wall fixing kit. Each shelf holds up to 30 kg."
+      },
+      "care": {
+        "uz": "Quruq yumshoq mato bilan arting. To‘g‘ridan-to‘g‘ri quyosh nuri va isitish moslamalaridan 1 m uzoqda saqlang.",
+        "ru": "Протирайте сухой мягкой тканью. Держите вдали от прямых солнечных лучей и на расстоянии 1 м от обогревателей.",
+        "en": "Wipe with a dry soft cloth. Keep out of direct sunlight and at least 1 m from heaters."
+      },
+      "variants": [
+        {
+          "id": "boysun-wn",
+          "color": "walnut",
+          "sku": "OST-BOYSUN-WN",
+          "stock": 4
+        }
+      ]
+    },
+    {
+      "id": "oqsoy",
+      "name": {
+        "uz": "Oqsoy metall stuli",
+        "ru": "Металлический стул Оксой",
+        "en": "Oqsoy Metal Chair"
+      },
+      "category": "chairs",
+      "materials": [
+        "metal"
+      ],
+      "images": [
+        "/images/chair-metal.jpg",
+        "/images/chairs-black.jpg"
+      ],
+      "price": 1250000,
+      "tabs": [
+        "new"
+      ],
+      "dims": [
+        44,
+        48,
+        80
+      ],
+      "weight": 4.5,
+      "warrantyMonths": 18,
+      "leadDays": 14,
+      "popularity": 36,
+      "createdAt": "2026-11-15",
+      "desc": {
+        "uz": "Kukunli bo‘yoq qoplamali po‘lat stul. Ayvon va terrasada ham ishlatsa bo‘ladi.",
+        "ru": "Стальной стул с порошковым покрытием. Подходит и для веранды, и для террасы.",
+        "en": "A powder-coated steel chair that also works on a veranda or terrace."
+      },
+      "care": {
+        "uz": "Quruq yumshoq mato bilan arting. To‘g‘ridan-to‘g‘ri quyosh nuri va isitish moslamalaridan 1 m uzoqda saqlang.",
+        "ru": "Протирайте сухой мягкой тканью. Держите вдали от прямых солнечных лучей и на расстоянии 1 м от обогревателей.",
+        "en": "Wipe with a dry soft cloth. Keep out of direct sunlight and at least 1 m from heaters."
+      },
+      "variants": [
+        {
+          "id": "oqsoy-wh",
+          "color": "white",
+          "sku": "OST-OQSOY-WH",
+          "stock": 20
+        },
+        {
+          "id": "oqsoy-bk",
+          "color": "black",
+          "sku": "OST-OQSOY-BK",
+          "stock": 16
+        },
+        {
+          "id": "oqsoy-tl",
+          "color": "teal",
+          "sku": "OST-OQSOY-TL",
+          "stock": 6
+        }
+      ]
+    },
+    {
+      "id": "ugom",
+      "name": {
+        "uz": "Ugom minimal stuli",
+        "ru": "Минималистичный стул Угом",
+        "en": "Ugom Minimal Chair"
+      },
+      "category": "chairs",
+      "materials": [
+        "beech"
+      ],
+      "images": [
+        "/images/chair-white2.jpg",
+        "/images/chair-wall.jpg"
+      ],
+      "price": 1590000,
+      "tabs": [
+        "new"
+      ],
+      "dims": [
+        42,
+        46,
+        77
+      ],
+      "weight": 3.4,
+      "warrantyMonths": 18,
+      "leadDays": 14,
+      "popularity": 44,
+      "createdAt": "2026-11-20",
+      "desc": {
+        "uz": "Hech narsa ortiqcha emas: to‘rt oyoq, o‘rindiq va ingichka suyanchiq. Yorug‘ xonalar uchun.",
+        "ru": "Ничего лишнего: четыре ножки, сиденье и тонкая спинка. Для светлых комнат.",
+        "en": "Nothing extra: four legs, a seat and a slim back. For bright rooms."
+      },
+      "care": {
+        "uz": "Quruq yumshoq mato bilan arting. To‘g‘ridan-to‘g‘ri quyosh nuri va isitish moslamalaridan 1 m uzoqda saqlang.",
+        "ru": "Протирайте сухой мягкой тканью. Держите вдали от прямых солнечных лучей и на расстоянии 1 м от обогревателей.",
+        "en": "Wipe with a dry soft cloth. Keep out of direct sunlight and at least 1 m from heaters."
+      },
+      "variants": [
+        {
+          "id": "ugom-wh",
+          "color": "white",
+          "sku": "OST-UGOM-WH",
+          "stock": 9
+        },
+        {
+          "id": "ugom-nt",
+          "color": "natural",
+          "sku": "OST-UGOM-NT",
+          "stock": 9
+        }
+      ]
+    },
+    {
+      "id": "tolqin",
+      "name": {
+        "uz": "To‘lqin chiziqli chiroq",
+        "ru": "Линейный светильник Тулкин",
+        "en": "Tolqin Linear Lamp"
+      },
+      "category": "lighting",
+      "materials": [
+        "metal"
+      ],
+      "images": [
+        "/images/lamp-shallow.jpg",
+        "/images/table-white.jpg"
+      ],
+      "price": 2350000,
+      "tabs": [
+        "top"
+      ],
+      "dims": [
+        120,
+        6,
+        4
+      ],
+      "weight": 2.1,
+      "warrantyMonths": 24,
+      "leadDays": 14,
+      "popularity": 52,
+      "createdAt": "2026-08-30",
+      "desc": {
+        "uz": "Ingichka chiziqli LED chiroq, yorqinligi sozlanadi. Uzun stol yoki ish joyi ustiga.",
+        "ru": "Тонкий линейный LED-светильник с регулировкой яркости. Над длинным столом или рабочим местом.",
+        "en": "A slim dimmable linear LED light for over a long table or workspace."
+      },
+      "care": {
+        "uz": "Tozalashdan oldin tokdan uzing. E27 LED lampa, maksimal 12 Vt tavsiya etiladi.",
+        "ru": "Перед чисткой отключите от сети. Рекомендуется LED-лампа E27, не более 12 Вт.",
+        "en": "Unplug before cleaning. Use an E27 LED bulb, 12 W maximum."
+      },
+      "variants": [
+        {
+          "id": "tolqin-bk",
+          "color": "black",
+          "sku": "OST-TOLQIN-BK",
+          "stock": 7
+        },
+        {
+          "id": "tolqin-wh",
+          "color": "white",
+          "sku": "OST-TOLQIN-WH",
+          "stock": 3
+        }
+      ]
+    }
+  ]
+}

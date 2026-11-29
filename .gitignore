@@ -1,0 +1,14 @@
+# OS / editors
+.DS_Store
+*.log
+.vscode/
+.idea/
+
+# Local-only Claude settings (shared launch.json stays tracked)
+.claude/settings.local.json
+.claude/worktrees/
+
+# Secrets — never commit; see backend/.env.example
+.env
+.env.*
+!.env.example

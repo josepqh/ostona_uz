@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+media/
+.test-media/
+staticfiles/
+.coverage
+htmlcov/
+.pytest_cache/
