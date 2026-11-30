@@ -117,6 +117,22 @@ class TestPlaceOrder:
         assert first.json()["number"] == again.json()["number"]
         assert Order.objects.count() == 1 and stock("OST-BODOM-WH") == 8
 
+    def test_idempotency_key_of_another_guest_reveals_nothing(self, api, product):
+        h = {"HTTP_IDEMPOTENCY_KEY": "a1b2c3d4e5f6g7h8"}
+        api.post(URL, payload(), format="json", **h)
+        r = api.post(URL, payload(phone="+998 93 000 00 00", name="Boshqa"), format="json", **h)
+        assert r.status_code == 409 and r.json()["code"] == "idempotency_conflict"
+        assert "Rustam" not in r.content.decode() and "number" not in r.json()
+        assert Order.objects.count() == 1
+
+    def test_idempotency_key_of_another_account_reveals_nothing(self, api, product):
+        h = {"HTTP_IDEMPOTENCY_KEY": "k9k9k9k9k9k9k9k9"}
+        api.force_authenticate(UserFactory())
+        api.post(URL, payload(), format="json", **h)
+        api.force_authenticate(UserFactory())
+        r = api.post(URL, payload(), format="json", **h)
+        assert r.status_code == 409 and "items" not in r.json()
+
     def test_bad_idempotency_key_rejected(self, api, product):
         assert api.post(URL, payload(), format="json", HTTP_IDEMPOTENCY_KEY="x").status_code == 400
 
@@ -205,3 +221,15 @@ def test_telegram_failure_does_not_break_checkout(api, product):
         r = api.post(URL, payload(), format="json")
     assert r.status_code == 201 and post.call_count == 1
     assert "OST-" in post.call_args.kwargs["json"]["text"]
+
+
+@pytest.mark.django_db(transaction=True)
+@override_settings(TELEGRAM_BOT_TOKEN="123:SECRET-TOKEN", TELEGRAM_MANAGERS_CHAT_ID="-100")
+def test_telegram_failure_log_does_not_contain_token(api, product, caplog):
+    import requests
+
+    err = requests.ConnectionError("Max retries exceeded with url: /bot123:SECRET-TOKEN/sendMessage")
+    with mock.patch("apps.orders.services.requests.post", side_effect=err):
+        api.post(URL, payload(), format="json")
+    assert "Telegram notification failed" in caplog.text
+    assert "SECRET-TOKEN" not in caplog.text

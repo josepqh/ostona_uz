@@ -14,7 +14,11 @@ IDEMPOTENCY_KEY = re.compile(r"^[A-Za-z0-9_-]{16,64}$")
 
 
 def business_error_response(err: services.OrderError) -> Response:
-    http = status.HTTP_409_CONFLICT if err.code in {"insufficient_stock", "unavailable"} else status.HTTP_400_BAD_REQUEST
+    http = (
+        status.HTTP_409_CONFLICT
+        if err.code in {"insufficient_stock", "unavailable", "idempotency_conflict"}
+        else status.HTTP_400_BAD_REQUEST
+    )
     return Response({"code": err.code, "detail": err.detail, "fields": err.fields}, status=http)
 
 

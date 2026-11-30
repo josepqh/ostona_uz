@@ -134,13 +134,25 @@ def _format_number(pk: int) -> str:
     return f"OST-{timezone.localdate().year}-{pk:06d}"
 
 
+def _replay(existing: Order, user, data: dict) -> Order:
+    """Return the original order for a retried request — but only to the same customer.
+
+    A key belonging to someone else (different account, or a guest order with a different phone) must not
+    reveal that order's details, so it is rejected without echoing anything back.
+    """
+    same_user = existing.user_id == (user.pk if user and user.is_authenticated else None)
+    if not same_user or existing.phone != data.get("phone"):
+        raise OrderError("idempotency_conflict", "This Idempotency-Key was already used for a different order.")
+    return existing
+
+
 @transaction.atomic
 def place_order(*, data: dict, user=None, idempotency_key: str | None = None, language: str = "uz") -> tuple[Order, bool]:
     """Create an order. Returns (order, created). A repeated idempotency key returns the original order."""
     if idempotency_key:
         existing = Order.objects.filter(idempotency_key=idempotency_key).first()
         if existing:
-            return existing, False
+            return _replay(existing, user, data), False
 
     lines = load_lines(data["items"], lock=True)
     for line in lines:
@@ -180,7 +192,7 @@ def place_order(*, data: dict, user=None, idempotency_key: str | None = None, la
     except IntegrityError:
         # Two identical requests raced past the lookup above; return the winner.
         if idempotency_key:
-            return Order.objects.get(idempotency_key=idempotency_key), False
+            return _replay(Order.objects.get(idempotency_key=idempotency_key), user, data), False
         raise
     order.number = _format_number(order.pk)
     order.save(update_fields=["number"])
@@ -240,5 +252,6 @@ def notify_managers(order_id: int) -> None:
     )
     try:
         requests.post(f"https://api.telegram.org/bot{token}/sendMessage", json={"chat_id": chat, "text": text}, timeout=5)
-    except requests.RequestException:
-        log.warning("Telegram notification failed for %s", order.number, exc_info=True)
+    except requests.RequestException as exc:
+        # No exc_info / str(exc): the request URL contains the bot token and would leak into logs.
+        log.warning("Telegram notification failed for %s: %s", order.number, type(exc).__name__)
