@@ -1,4 +1,4 @@
-import { variantPrice, type L, type Product, type Variant } from './catalog'
+import type { L, Product, Variant } from './catalog'
 
 export interface CartLine {
   key: string
@@ -41,6 +41,8 @@ export const regions: Array<{ id: string; name: L }> = [
   { id: 'syrdarya', name: { uz: 'Sirdaryo', ru: 'Сырдарья', en: 'Syrdarya' } },
   { id: 'surkhandarya', name: { uz: 'Surxondaryo', ru: 'Сурхандарья', en: 'Surkhandarya' } },
 ]
+
+export const variantPrice = (p: Product, v?: Variant) => v?.price ?? p.price
 
 /** Cart key is `${productSlug}:${variantSku}`. */
 export const cartKey = (slug: string, sku: string) => `${slug}:${sku}`

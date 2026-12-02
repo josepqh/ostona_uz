@@ -88,3 +88,26 @@ def test_facets_skip_their_own_group(api, product, sofa):
     assert f["colors"] == {"white": 1, "olive": 1, "grey": 0}
     assert api.get("/api/v1/products/facets/?sort=bogus").status_code == 200  # sort is not a facet input
     assert api.get("/api/v1/products/facets/?min=abc").status_code == 400
+
+
+@pytest.mark.django_db
+def test_seed_demo_reattaches_photos_lost_with_an_ephemeral_disk(settings, tmp_path):
+    from pathlib import Path
+
+    from django.core.management import call_command
+
+    from apps.catalog.models import Product
+
+    settings.MEDIA_ROOT = tmp_path
+    photos = Path(__file__).resolve().parents[4] / "frontend/public/images"
+    call_command("seed_demo", images=photos)
+    product = Product.objects.get(slug="zomin")
+    first = list(product.images.values_list("image", flat=True))
+    assert first and all((tmp_path / name).exists() for name in first)
+
+    for name in first:  # simulate a restart that wiped media/
+        (tmp_path / name).unlink()
+    call_command("seed_demo", images=photos)
+
+    again = list(product.images.values_list("image", flat=True))
+    assert len(again) == len(first) and all((tmp_path / name).exists() for name in again)

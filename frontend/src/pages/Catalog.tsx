@@ -1,18 +1,19 @@
-import { ChevronDown, SlidersHorizontal, X } from 'lucide-react'
+import { SlidersHorizontal, X } from 'lucide-react'
 import { useCallback, useEffect, useId, useRef, useState } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router'
 import { keepPreviousData, useInfiniteQuery } from '@tanstack/react-query'
 import { apiGet } from '../api'
 import { useFacets, useMeta, type Facets, type Meta, type Page, type Product } from '../catalog'
 import { LoadError, ProductCard, ProductCardSkeleton } from '../components/ProductCard'
+import { Select } from '../components/Select'
 import { formatPrice, useLangPath, useT, type Key } from '../i18n'
-import { list, num, readFilters, readSort, toApiQuery, useTitle, type Filters } from '../lib'
+import { list, num, readFilters, readSort, toApiQuery, useTitle, type Filters, type Sort } from '../lib'
 import { usePresence } from '../motion'
 import { useUi } from '../store'
 import NotFound from './NotFound'
 
 const PAGE = 9
-const sortOptions: Array<{ id: string; key: Key }> = [
+const sortOptions: Array<{ id: Sort; key: Key }> = [
   { id: 'popular', key: 'sortPopular' },
   { id: 'new', key: 'sortNew' },
   { id: 'price-asc', key: 'sortPriceAsc' },
@@ -164,19 +165,12 @@ export default function Catalog() {
                 {products.isPending ? t('loading') : products.isError && !products.data ? '' : `${total} ${t('results')}`}
               </h2>
             </div>
-            <label className="relative flex items-center gap-2 text-sm">
-              <span className="text-fg-muted">{t('sortBy')}:</span>
-              <select
-                value={sort}
-                onChange={(e) => update({ sort: e.target.value === 'popular' ? undefined : e.target.value })}
-                className="min-h-11 appearance-none bg-transparent pr-7 font-medium focus-visible:outline-2"
-              >
-                {sortOptions.map((s) => (
-                  <option key={s.id} value={s.id}>{t(s.key)}</option>
-                ))}
-              </select>
-              <ChevronDown className="pointer-events-none absolute right-0 size-4" strokeWidth={1.5} aria-hidden="true" />
-            </label>
+            <Select
+              label={`${t('sortBy')}:`}
+              value={sort}
+              options={sortOptions.map((s) => ({ value: s.id, label: t(s.key) }))}
+              onChange={(v) => update({ sort: v === 'popular' ? undefined : v })}
+            />
           </div>
 
           {chips.length ? (

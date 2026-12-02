@@ -80,7 +80,10 @@ class Command(BaseCommand):
                     sku=v["sku"],
                     defaults={"product": product, "color": cols[v["color"]], "price": v.get("price"), "stock": v["stock"], "sort_order": i},
                 )
-            if images and not product.images.exists():
+            # Re-attach photos whose files are gone too: hosts with an ephemeral disk (Render free) wipe media/ on restart.
+            existing = list(product.images.all())
+            if images and (not existing or any(not img.image.storage.exists(img.image.name) for img in existing)):
+                product.images.all().delete()
                 for i, src in enumerate(p["images"]):
                     path = images / Path(src).name
                     with path.open("rb") as fh:

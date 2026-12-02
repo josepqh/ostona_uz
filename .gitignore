@@ -8,6 +8,9 @@
 .claude/settings.local.json
 .claude/worktrees/
 
+# Generated knowledge graph (rebuild with /graphify)
+graphify-out/
+
 # Secrets — never commit; see backend/.env.example
 .env
 .env.*

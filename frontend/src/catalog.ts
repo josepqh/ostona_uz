@@ -114,5 +114,3 @@ export function useProductsBySlug(slugs: string[]) {
 }
 
 export const isNotFound = (err: unknown) => err instanceof Error && (err as Error & { status?: number }).status === 404
-
-export const variantPrice = (p: Product, v?: Variant) => v?.price ?? p.price
