@@ -111,3 +111,23 @@ def test_seed_demo_reattaches_photos_lost_with_an_ephemeral_disk(settings, tmp_p
 
     again = list(product.images.values_list("image", flat=True))
     assert len(again) == len(first) and all((tmp_path / name).exists() for name in again)
+
+
+@pytest.mark.django_db
+def test_seed_demo_keep_existing_preserves_admin_edits():
+    from django.core.management import call_command
+
+    from apps.catalog.models import Product, ProductVariant
+    from apps.orders.models import PromoCode
+
+    call_command("seed_demo")
+    Product.objects.filter(slug="zomin").update(price=1)
+    variant = ProductVariant.objects.filter(product__slug="zomin").first()
+    ProductVariant.objects.filter(pk=variant.pk).update(stock=0)
+    PromoCode.objects.filter(code="OSTONA10").update(is_active=False)
+
+    call_command("seed_demo", keep_existing=True)
+
+    assert Product.objects.get(slug="zomin").price == 1
+    assert ProductVariant.objects.get(pk=variant.pk).stock == 0
+    assert PromoCode.objects.get(code="OSTONA10").is_active is False

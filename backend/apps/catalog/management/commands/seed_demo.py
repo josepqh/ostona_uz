@@ -33,25 +33,34 @@ class Command(BaseCommand):
 
     def add_arguments(self, parser):
         parser.add_argument("--images", type=Path, help="Folder with product photos (frontend/public/images)")
+        parser.add_argument(
+            "--keep-existing",
+            action="store_true",
+            help="Only create missing rows; never overwrite prices, stock or promo codes edited in the admin (use on deploy).",
+        )
 
     @transaction.atomic
-    def handle(self, *args, images: Path | None = None, **opts):
+    def handle(self, *args, images: Path | None = None, keep_existing: bool = False, **opts):
+        def upsert(model, defaults, **lookup):
+            manager = model.objects
+            return (manager.get_or_create if keep_existing else manager.update_or_create)(defaults=defaults, **lookup)
+
         data = json.loads(FIXTURE.read_text(encoding="utf-8"))
         if images and not images.is_dir():
             raise CommandError(f"Image folder not found: {images}")
 
         cats = {}
         for i, (slug, name) in enumerate(data["categories"].items()):
-            cats[slug], _ = Category.objects.update_or_create(slug=slug, defaults={**tr("name", name), "sort_order": i})
-        mats = {slug: Material.objects.update_or_create(slug=slug, defaults=tr("name", n))[0] for slug, n in data["materials"].items()}
+            cats[slug], _ = upsert(Category, slug=slug, defaults={**tr("name", name), "sort_order": i})
+        mats = {slug: upsert(Material, tr("name", n), slug=slug)[0] for slug, n in data["materials"].items()}
         cols = {
-            slug: Color.objects.update_or_create(slug=slug, defaults={**tr("name", c["name"]), "hex": c["hex"]})[0]
-            for slug, c in data["colors"].items()
+            slug: upsert(Color, slug=slug, defaults={**tr("name", c["name"]), "hex": c["hex"]})[0] for slug, c in data["colors"].items()
         }
 
         for p in data["products"]:
             w, d, h = p["dims"]
-            product, _ = Product.objects.update_or_create(
+            product, created = upsert(
+                Product,
                 slug=p["id"],
                 defaults={
                     **tr("name", p["name"]),
@@ -72,11 +81,13 @@ class Command(BaseCommand):
                     "is_new": "new" in p["tabs"],
                 },
             )
-            product.materials.set([mats[m] for m in p["materials"]])
-            # auto_now_add ignores values on create; set the demo date explicitly so "newest" sorting is meaningful.
-            Product.objects.filter(pk=product.pk).update(created_at=parse_date_tz(p["createdAt"]))
+            if created or not keep_existing:
+                product.materials.set([mats[m] for m in p["materials"]])
+                # auto_now_add ignores values on create; set the demo date explicitly so "newest" sorting is meaningful.
+                Product.objects.filter(pk=product.pk).update(created_at=parse_date_tz(p["createdAt"]))
             for i, v in enumerate(p["variants"]):
-                ProductVariant.objects.update_or_create(
+                upsert(
+                    ProductVariant,
                     sku=v["sku"],
                     defaults={"product": product, "color": cols[v["color"]], "price": v.get("price"), "stock": v["stock"], "sort_order": i},
                 )
@@ -91,8 +102,6 @@ class Command(BaseCommand):
                         img.image.save(path.name, File(fh), save=True)
 
         for code, kind, value, min_total in [("OSTONA10", "percent", 10, 3_000_000), ("YANGIUY", "fixed", 500_000, 5_000_000)]:
-            PromoCode.objects.update_or_create(
-                code=code, defaults={"kind": kind, "value": value, "min_total": min_total, "is_active": True}
-            )
+            upsert(PromoCode, code=code, defaults={"kind": kind, "value": value, "min_total": min_total, "is_active": True})
 
         self.stdout.write(self.style.SUCCESS(f"Seeded {Product.objects.count()} products, {ProductVariant.objects.count()} variants."))
